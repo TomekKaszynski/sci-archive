@@ -1,0 +1,70 @@
+{
+  "title": "Scored against Gaia DR4: 6 of our 9 sealed claims held. Fast wide binaries received the astrometric-binary flag 4.5 times as often as slow wide binaries, but many more pairs received it than forecast",
+  "abstract": "This paper scores a forecast signed on 2 December 2026 at 02:50 UTC. The fourth data release of Gaia (DR4) opened at 11:00 UTC. A wide binary is a pair of stars that orbit each other at a separation of thousands of astronomical units. The scaled velocity of a pair is its relative sky velocity divided by the Newtonian circular velocity at its separation. The usual explanation for fast pairs (scaled velocity from 1.2 to 2.5) is an unseen third star. The forecast used a fixed list of 8,573 wide binaries that passed quality cuts in the third release (DR3): RUWE less than 1.4 and no DR3 non-single-star flag. It predicted how often DR4 assigns its astrometric-binary flag (non_single_star, bit 0) to a star of a pair. It compared 636 fast pairs with 6,158 slow pairs (scaled velocity less than 0.8). Result: 6 of the 9 sealed claims are true. The flag rate is 44.5% for fast pairs (283 of 636) and 9.95% for slow pairs (613 of 6,158). The ratio is 4.47 (claim: at least 4; point estimate 11; true). The two claims about the rates are false: the forecast intervals were 7% to 31% and 0.4% to 5.5%. DR4 assigned the flag to 7.2% of the stars of the list, many more than the forecast assumed. The rates of four velocity groups are 10%, 16%, 36% and 51%. The rate of the fastest group is 1.44 times the rate of the group before it (claim: at least 1.2; true). For pairs where both stars have DR3 RUWE less than 1.1, the ratio is 4.83 (claim: at least 3; true). For bits 0 to 2 together the ratio is 4.25 (claim: at least 2; true). Without the pairs with one of these bits, fast pairs are 4.75% of the remaining pairs (claim: at least 5.0%; false). Of the 100 pairs with the highest published score, 57 have the flag (claim: at least 20; true). The AUC of the score is 0.71 (claim: at least 0.70; true). The stated confidences were too high: the Brier score is 0.245, and 50% for each claim gives 0.250. Three things differ from the published grading plan. The flag is in table all_source_flags, not in gaia_source. The fetch step of the grading script is new. The data come from the Gaia mirror at ARI Heidelberg, because the ESA archive refused the anonymous queries of this work from 12:19 to 16:33 UTC. The mirror did not give two non-single-star tables, so a part of the cross-check is absent. A new version will replace this paper if the ESA archive gives different numbers. The bundle contains the mirror answers, the pair outcomes, the scripts and the 338 fast pairs with non_single_star = 0.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.GA"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Gaia DR4 scoring",
+    "Gaia DR4",
+    "Gaia DR3",
+    "wide binaries",
+    "unseen companions",
+    "hierarchical triples",
+    "astrometric binaries",
+    "non_single_star",
+    "all_source_flags",
+    "forecast verification",
+    "sealed predictions",
+    "calibration",
+    "Brier score"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_forecast_and_result.png",
+      "caption": "Share of wide binaries to which Gaia DR4 assigned the astrometric-binary flag, for four ranges of the DR3 scaled velocity. Orange: the forecast with its 80% interval, signed before the release. Green: the DR4 result. All four results are above the forecast intervals; the order of the groups is as forecast."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7f59fa76adb4d6502e6684d469d7ab3ebe0501b0aa0b6e9be244186d43d3782c",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "This paper scores the nine sealed claims of the forecast against Gaia DR4: six are true and three are false."
+    },
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "reason": "Score of a contribution to the campaign of predictions signed before the release of Gaia DR4."
+    },
+    {
+      "target": "https://gea.esac.esa.int/archive/documentation/GDR4/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Released data model: table all_source_flags and the bits of non_single_star."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-known-issues",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Known issues of the non_single_star flag."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab323",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source catalogue of the wide binaries of the forecast."
+    }
+  ]
+}
