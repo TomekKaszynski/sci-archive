@@ -1,0 +1,169 @@
+{
+  "title": "Signed before Gaia's fourth data release: fast wide binaries will receive the astrometric-binary flag at least four times as often as slow wide binaries",
+  "abstract": "A wide binary is a pair of stars that orbit each other at a separation of thousands of astronomical units. The Gaia space telescope measures how stars move across the sky. The scaled velocity of a pair is its relative sky velocity divided by the Newtonian circular velocity at its separation. For Newtonian gravity, the scaled velocity of a bound pair of two stars cannot exceed 1.414. In Gaia's third data release (DR3, 34 months of data), 636 of 8,573 selected wide binaries (7.4%) have a scaled velocity from 1.2 to 2.5. The usual explanation is an unseen third star near one member. All gravity tests with wide binaries depend on the number of such stars. The fourth release (DR4, 66 months, 2 December 2026) assigns a flag to stars that show an unseen companion (gaia_source.non_single_star; bit 0 is the astrometric flag). This paper was signed before the release. It predicts how often a star of a pair receives the flag, for the 636 fast pairs (tail) and for the 6,158 slow pairs with a scaled velocity below 0.8 (core). Backtest: among pairs with no sign of a companion in DR2 (22 months), DR3 assigned the astrometric flag to 43 of 786 fast pairs (5.5%) and to 19 of 4,893 slow pairs (0.39%). The ratio is 14. The grading script reproduces these counts from the public archive. Sealed claims with confidences: C1, the tail rate of the astrometric flag is at least 4 times the core rate (87%; point estimate 11). C2, the tail rate is 7% to 31% (80%; 16%). C3, the core rate is 0.4% to 5.5% (80%; 1.4%). C4, the rate from 1.414 to 2.5 is at least 1.2 times the rate from 1.2 to 1.414 (80%). C5, for pairs with DR3 RUWE below 1.1 for both stars, the ratio is at least 3 (80%). C6, for bits 0 to 2 together, the ratio is at least 2 (85%). C7, after the removal of all pairs with one of these bits, fast pairs are at least 5.0% of the sample (85%); two-body Newtonian orbits give 0.5% to 0.9%. C8, at least 20% of the 100 pairs with the highest published score receive the astrometric flag (85%), and the AUC of the score is at least 0.70 (75%). A ratio near 1 in C1 shows that companions that DR4 can find do not cause the fast pairs. The pair list with scores, the backtest with its code and the grading script with the exact queries are in this bundle with SHA-256 digests. The rates are a judgement from the backtest and from three estimates. The absolute rates (C2, C3) are most likely to fail, because the DR4 rules that accept a companion solution are not public.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.GA"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Gaia DR3",
+    "Gaia DR4",
+    "wide binaries",
+    "unseen companions",
+    "hierarchical triples",
+    "astrometric binaries",
+    "non_single_star",
+    "RUWE",
+    "scaled velocity",
+    "modified gravity",
+    "MOND",
+    "preregistration",
+    "sealed predictions",
+    "forecast verification",
+    "backtest"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_backtest_and_forecast.png",
+      "caption": "Left: the backtest. Pairs with no sign of a companion in Gaia DR2 and the share to which Gaia DR3 assigned the astrometric-binary flag, for four ranges of the scaled velocity (80% intervals). Right: the forecast for Gaia DR4, signed before the release (80% intervals)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "reason": "This paper is a contribution to the campaign of predictions signed before the release of Gaia DR4."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab323",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source catalogue of wide binaries from Gaia EDR3."
+    },
+    {
+      "target": "doi:10.5281/zenodo.4435257",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Catalogue file all_columns_catalog.fits.gz."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039657",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia EDR3 data."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243782",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 non-single-star tables and flag."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DR3 astrometric binary processing and its input selection."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039709",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Definition of RUWE and the EDR3 astrometric solution."
+    },
+    {
+      "target": "doi:10.1088/0067-0049/208/1/9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Main-sequence relation between absolute magnitude and mass."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty3109",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Perspective correction for wide binaries."
+    },
+    {
+      "target": "doi:10.1093/mnrasl/slz161",
+      "relations": [
+        "supports"
+      ],
+      "reason": "The backtest shows that fast pairs get the DR3 astrometric flag 14 times as often as slow pairs, as hidden companions predict."
+    },
+    {
+      "target": "doi:10.1093/mnras/staa1522",
+      "relations": [
+        "supports"
+      ],
+      "reason": "RUWE and hidden companions in wide binaries."
+    },
+    {
+      "target": "doi:10.1093/mnras/stz1898",
+      "reason": "The tail of fast pairs in Gaia DR2."
+    },
+    {
+      "target": "doi:10.21105/astro.2205.02846",
+      "reason": "Gravity test with wide binaries from Gaia EDR3."
+    },
+    {
+      "target": "doi:10.33232/001c.142887",
+      "reason": "Gravity test with a model of triple systems."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad3393",
+      "reason": "Gravity test with a model of hidden close companions."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ace101",
+      "reason": "Gravity test that reports an anomaly at low acceleration."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.10404",
+      "reason": "Gravity test with a sample selected to be free of hidden companions."
+    },
+    {
+      "target": "https://arxiv.org/abs/2607.14450",
+      "reason": "Recent test of data quality control and multiple-star models."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2306",
+      "reason": "Gravity test that reports an anomaly at low acceleration."
+    },
+    {
+      "target": "doi:10.21105/astro.2210.07781",
+      "reason": "Simulation of how future data can find triple systems among wide binaries."
+    },
+    {
+      "target": "doi:10.1093/mnras/stac959",
+      "reason": "Astrometric signs of binaries as a function of the data span."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.02476",
+      "reason": "Predicted RUWE limit for good single-star fits in DR4."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202140807",
+      "reason": "Proper-motion bias of bright EDR3 stars."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Expected DR4 table sizes and the draft data model."
+    }
+  ]
+}
